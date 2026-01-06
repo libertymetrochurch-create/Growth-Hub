@@ -1,0 +1,8 @@
+{
+  "name": "Growth Hub Discipleship",
+  "description": "A comprehensive spiritual growth and discipleship platform featuring AI-powered mentoring, progress tracking, and secure journaling, all powered by Firebase and Google Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
